@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>የቪዲዮ አውቶሜሽን ትምህርት — UK Dark Cinema & 24/7 Cloud Bot</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #131722;
+      --card-2: #191f2e;
+      --border: #262e42;
+      --gold: #f5c542;
+      --cyan: #5ce1e6;
+      --text: #eef1f7;
+      --muted: #9aa6be;
+      --green: #3ddc97;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", "Noto Sans Ethiopic", system-ui, sans-serif;
+      background: radial-gradient(circle at top right, #182033 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, #161b29 0%, #0f131d 100%);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: 18px;
+      padding: 36px 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 197, 66, 0.14);
+      color: var(--gold);
+      border: 1px solid rgba(245, 197, 66, 0.4);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 30px; line-height: 1.3; margin-bottom: 10px; color: #fff; }
+    .subtitle { color: var(--muted); font-size: 15.5px; max-width: 760px; }
+    .actions { margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      background: var(--gold);
+      color: #0b0d12;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .btn:hover { opacity: 0.9; }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .flow-step {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-align: center;
+    }
+    .flow-step span {
+      display: block;
+      font-size: 11px;
+      color: var(--cyan);
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .flow-step strong { font-size: 14px; color: #fff; }
+    .grid { display: grid; gap: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 28px;
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(245, 197, 66, 0.15);
+      border: 1px solid rgba(245, 197, 66, 0.4);
+      color: var(--gold);
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    h2 { font-size: 20px; color: #fff; }
+    ul { padding-left: 20px; color: var(--text); }
+    li { margin-bottom: 8px; }
+    li strong { color: var(--gold); }
+    code {
+      background: var(--card-2);
+      color: var(--cyan);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: Consolas, monospace;
+      font-size: 13px;
+    }
+    .exercise-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    .exercise-item input { margin-top: 5px; accent-color: var(--green); transform: scale(1.2); }
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 34px;
+    }
+    @media print {
+      body { background: #fff; color: #111; padding: 0; }
+      .hero, .card, .flow-step, .exercise-item {
+        background: #fff !important;
+        color: #111 !important;
+        border-color: #ccc !important;
+        box-shadow: none !important;
+      }
+      h1, h2, .flow-step strong { color: #111 !important; }
+      .subtitle, .footer { color: #444 !important; }
+      .btn { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="badge">Student Training Guide • 24/7 Automation</div>
+      <h1>የቪዲዮ አውቶሜሽን ትምህርት — UK Dark Cinema &amp; Cloud Bot</h1>
+      <p class="subtitle">
+        ተማሪው TikTok / Reels / Shorts ቫይራል ቪዲዮዎችን በPython፣ <code>ffmpeg</code>፣ AI (Whisper + YuNet) እና
+        <strong>GitHub Actions</strong> በመጠቀም መብራት ቢጠፋም እንኳን በየቀኑ ራስ-ሰር እንዴት እንደሚያመርትና እንደሚልክ የሚያሳይ መመሪያ።
+      </p>
+      <div class="actions">
+        <button class="btn" onclick="window.print()">Print / Save as PDF</button>
+      </div>
+    </section>
+
+    <section class="flow">
+      <div class="flow-step"><span>1. Source</span><strong>YouTube / Dailymotion</strong></div>
+      <div class="flow-step"><span>2. AI Speech</span><strong>Faster-Whisper</strong></div>
+      <div class="flow-step"><span>3. Vision</span><strong>YuNet Face Lock</strong></div>
+      <div class="flow-step"><span>4. Cinema Edit</span><strong>FFmpeg + BGM</strong></div>
+      <div class="flow-step"><span>5. Delivery</span><strong>GitHub → Telegram</strong></div>
+    </section>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-header"><div class="num">1</div><h2>የይዘት ስትራቴጂ (Niche &amp; Viral Hooks)</h2></div>
+        <ul>
+          <li><strong>Niche:</strong> UK Dark Cinema / Mindset (Tom Hardy, Tyson Fury, Cillian Murphy, Idris Elba) — ረጋ ያለ ግን ጥልቅ መልእክት ያላቸው ቃለ-መጠይቆች።</li>
+          <li><strong>0–3 ሰከንድ Hook:</strong> ተመልካቹ እንዳያልፍ (scroll stop) ከላይ የሚታይ ቀልብ የሚስብ ርዕስ (ለምሳሌ <code>WHY TOM HARDY KEEPS HIS CIRCLE SMALL</code>)።</li>
+          <li><strong>Follower CTA &amp; Pinned Comment:</strong> መጨረሻ ላይ <code>FOLLOW FOR PART 2</code> እና ኮሜንት ላይ ውይይት የሚቀሰቅስ ጥያቄ።</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header"><div class="num">2</div><h2>የቪዲዮ ኤዲቲንግ ፓይፕላይን (Anti-Unoriginal Content)</h2></div>
+        <ul>
+          <li><strong>Transcription:</strong> <code>faster-whisper</code> ድምጹን ወደ ቃል-በቃል (word-level timestamps) ጽሑፍ ይቀይራል።</li>
+          <li><strong>Face Tracking:</strong> YuNet (<code>face_detection_yunet.onnx</code>) ተናጋሪው ፊት ከ<code>1080x1080</code> ካሬ ውስጥ ሳይወጣ 100% መሃል ላይ ያስቀምጣል።</li>
+          <li><strong>Visual Fingerprint Shift:</strong> ቀጣይነት ያለው <code>1.00x → 1.09x</code> zoom + በየ 4.5 ሰከንዱ beat-snap zoom + Dark Cinema color grade + temporal film grain (<code>noise</code>) + radial vignette።</li>
+          <li><strong>Audio &amp; Metadata:</strong> Voice EQ (<code>highpass=85</code>, <code>equalizer=250</code>, <code>acompressor</code>, <code>loudnorm</code>) + <code>atempo=1.01833</code> + ambient BGM + <code>-map_metadata -1</code>።</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header"><div class="num">3</div><h2>0% ድግግሞሽ (Anti-Duplication Vault)</h2></div>
+        <ul>
+          <li>ሁሉም የተሰሩ ክሊፖች በ<code>empire_clip_vault.json</code> ውስጥ በ<code>id</code>፣ <code>source</code> እና <code>title</code> ይመዘገባሉ።</li>
+          <li>ስክሪፕቱ አዲስ ቪዲዮ ከመስራቱ በፊት ይህን ፋይል አንብቦ ቀደም ሲል የተሰራ ቪዲዮ ወይም Hook እንዳይደገም ያረጋግጣል።</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header"><div class="num">4</div><h2>24/7 Cloud Automation (GitHub Actions)</h2></div>
+        <ul>
+          <li><strong>Schedule:</strong> <code>.github/workflows/daily_clips.yml</code> በየቀኑ ጠዋት <strong>9:00 AM (06:00 UTC)</strong> በGitHub Ubuntu ሰርቨር ላይ ይነሳል።</li>
+          <li><strong>Secrets:</strong> <code>TELEGRAM_BOT_TOKEN</code> እና <code>TELEGRAM_CHAT_ID</code> በEncrypted Secrets ውስጥ ይቀመጣሉ።</li>
+          <li><strong>Auto-Commit:</strong> 3ቱን ቪዲዮዎች ወደ Telegram ከላከ በኋላ የዘመነውን <code>empire_clip_vault.json</code> ራሱ <code>git push</code> ያደርጋል።</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header"><div class="num">5</div><h2>የተማሪ ተግባራዊ ልምምዶች (Checklist)</h2></div>
+        <label class="exercise-item">
+          <input type="checkbox" />
+          <div><strong>ልምምድ 1 — Hook ፍጠራ:</strong> አንድ የ30 ሰከንድ ንግግር ወስደህ 3 scroll-stopping Hook-ዎችን እና 1 Pinned Comment ጻፍ።</div>
+        </label>
+        <label class="exercise-item">
+          <input type="checkbox" />
+          <div><strong>ልምምድ 2 — Manual Run:</strong> GitHub Actions ላይ <em>Run workflow</em> ተጭነህ ሎጉን ተከታተልና Telegram ላይ የደረሰውን ቪዲዮ ገምግም።</div>
+        </label>
+        <label class="exercise-item">
+          <input type="checkbox" />
+          <div><strong>ልምምድ 3 — Vault ፍተሻ:</strong> <code>empire_clip_vault.json</code> ውስጥ አዲሱ ክሊፕ መመዝገቡን እና source ID-ው አለመደገሙን አረጋግጥ።</div>
+        </label>
+      </article>
+    </div>
+
+    <div class="footer">Wisdom Vault UK • Automated Content Engineering Curriculum</div>
+  </div>
+</body>
+</html>
